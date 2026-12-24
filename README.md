@@ -12,14 +12,12 @@ Estudiante de cuarto año de Ingeniería en Sistemas de Información en la UTN F
 | **[AI Ticket It](https://github.com/maaxi101/tp_individual)** | App móvil de venta de entradas, con reservas que vencen y control de cupo. Individual. | Node, Express, React Native, Jest |
 | **[Fuga de Memoria](https://github.com/maaxi101/sistemas-operativos-plug-n-pray)** | Simulación de un sistema operativo con seis procesos que se comunican por red. Grupal. | C, pthreads, sockets TCP, Linux |
 
-<!-- Sumar cuando esté el link: Código a Voluntad (Node, MongoDB) -->
-
 ## Tecnologías
 
-**Backend:** Java, Spring Boot, JPA, Node.js, Express
-**Datos:** SQL (MySQL, SQL Server), MongoDB
-**Frontend:** React Native, Handlebars, HTML, CSS
-**Otras:** Docker, RabbitMQ, C, Git, Jest
+- **Backend:** Java, Spring Boot, JPA, Node.js, Express
+- **Datos:** SQL (MySQL, SQL Server), MongoDB
+- **Frontend:** React Native, Handlebars, HTML, CSS
+- **Otras:** Docker, RabbitMQ, C, Git, Jest
 
 ## Contacto
 
