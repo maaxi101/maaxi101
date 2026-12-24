@@ -9,8 +9,9 @@ Estudiante de cuarto año de Ingeniería en Sistemas de Información en la UTN F
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | **[DonaTrack](https://github.com/maaxi101/DdS_Grupo_1)** | Gestión de donaciones para ONGs con servicios independientes, mensajería y seguimiento de camiones en un mapa. Grupal. | Java 23, Spring Boot, MySQL, MongoDB, RabbitMQ, Keycloak, Docker |
-| **[AI Ticket It](https://github.com/maaxi101/tp_individual)** | App móvil de venta de entradas, con reservas que vencen y control de cupo. Individual. | Node, Express, React Native, Jest |
+| **[AI Ticket It](https://github.com/maaxi101/Ai_Ticket_it)** | App móvil de venta de entradas, con reservas que vencen y control de cupo. Individual. | Node, Express, React Native, Jest |
 | **[Fuga de Memoria](https://github.com/maaxi101/sistemas-operativos-plug-n-pray)** | Simulación de un sistema operativo con seis procesos que se comunican por red. Grupal. | C, pthreads, sockets TCP, Linux |
+| **[Gestión de Bicicletería](https://github.com/maaxi101/gestion_bicicleteria_sql)** | Migración de una tabla de casi 300.000 filas a un modelo relacional y un modelo BI. | SQL Server, T-SQL |
 
 ## Tecnologías
 
