@@ -15,10 +15,12 @@ Estudiante de cuarto año de Ingeniería en Sistemas de Información en la UTN F
 
 ## Tecnologías
 
-- **Backend:** Java, Spring Boot, JPA, Node.js, Express
-- **Datos:** SQL (MySQL, SQL Server), MongoDB
-- **Frontend:** React Native, Handlebars, HTML, CSS
-- **Otras:** Docker, RabbitMQ, C, Git, Jest
+- **Backend:** Java, Spring Boot, JPA, Node.js, Express, API REST, GraphQL
+- **Datos:** SQL Server (T-SQL), MySQL, MongoDB
+- **Frontend:** JavaScript, React Native, Handlebars, HTML, CSS
+- **Herramientas:** Git, Docker, Azure (VM), RabbitMQ, Swagger, Postman, Jest
+- **Monitoreo:** Prometheus, Grafana, Loki
+- **Otros lenguajes:** C, Python
 
 ## Contacto
 
